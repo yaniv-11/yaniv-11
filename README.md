@@ -134,7 +134,7 @@ Worked on a production complaint management platform across backend engineering,
   <!---->
 </div>
 
-<p align="center"><sub>Vinay S · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Vinay S 
 
 <!-- gitskins:architecture -->
 ### How [mini-GPT](https://github.com/yaniv-11/mini-GPT) works
