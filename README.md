@@ -1,4 +1,4 @@
-<picture>
+[<picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=yaniv-11&mode=light&v=2026-12-31" />
   <img src="https://www.gitskins.com/api/section/pixel-room?username=yaniv-11&mode=dark&v=2026-12-31" width="100%" alt="Vinay S pixel room with live weather and latest commits" />
 </picture>
@@ -83,3 +83,4 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=yaniv-11&theme=nightowl&hide_border=true" alt="GitHub streak" />
 </p>
+](https://prod.d1tzxep7t5h00a.amplifyapp.com/)
