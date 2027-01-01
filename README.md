@@ -44,15 +44,4 @@ I build reliable backend systems, cloud-native applications, and production-read
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-0F172A?style=flat-square)
 
-## Connect
 
-| Platform | Profile |
-| :--- | :--- |
-| Portfolio | [prod.d1tzxep7t5h00a.amplifyapp.com](https://prod.d1tzxep7t5h00a.amplifyapp.com/) |
-| LinkedIn | [vinay-s-354b7b2b2](https://www.linkedin.com/in/vinay-s-354b7b2b2/) |
-| GitHub | [@yaniv-11](https://github.com/yaniv-11) |
-| Medium | [@vinays.6360](https://medium.com/@vinays.6360) |
-| LeetCode | [@_yaniv_11](https://leetcode.com/u/_yaniv_11/) |
-| Hugging Face | [@Vinay-11](https://huggingface.co/Vinay-11) |
-| Email | [vinays.6360@gmail.com](mailto:vinays.6360@gmail.com) |
-| Resume | [View resume](https://drive.google.com/file/d/1HHW8N_bh3hx9TKLOsp6yoNV_B0MzaCLr/view) |
